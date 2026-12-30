@@ -1,18 +1,26 @@
 <resources>
     <string name="app_name">ClipPrompt</string>
-    <string name="nav_studio">Studio</string>
+    <string name="nav_editor">Edit</string>
+    <string name="nav_studio">AI Prompt</string>
     <string name="nav_history">History</string>
     <string name="nav_guide">Guide</string>
-    <string name="hero_badge">AI VIDEO PROMPT STUDIO</string>
-    <string name="hero_subtitle">Video daalo, Hinglish mein change likho — AI se ready video-edit prompt aur guide pao.</string>
+    <string name="hero_badge">REAL VIDEO ENHANCER &amp; AI STUDIO</string>
+    <string name="hero_subtitle">Video daalo, Hinglish mein batao ya slider se edit karo — high-quality MP4 save karo.</string>
     <string name="honest_note">Note: Ye app direct AI video render nahi karta — ye video ko analyze karke pro editing prompt, step-by-step Hinglish guide aur 4K settings banata hai.</string>
+    <string name="editor_honest_note">Real On-Device Export: Brightness, contrast, color grade, warmth, sharpness, rotate, trim, speed, mute aur HD/4K export yahin phone par hokar naya MP4 banega. Aadmi→Gay swap ke liye AI Prompt tab use karo.</string>
     <string name="pick_video_title">Apna Video Chuno</string>
-    <string name="pick_video_subtitle">MP4, MOV ya Gallery se koi bhi clip select karo</string>
+    <string name="pick_video_subtitle">MP4, MOV ya Gallery se koi bhi reel select karo</string>
     <string name="change_video">Badlo</string>
     <string name="remove_video">Hatao</string>
     <string name="quick_changes_title">Kya change karna hai?</string>
     <string name="prompt_label">Hinglish mein apna idea likho</string>
     <string name="prompt_placeholder">Jaise: Aadmi ko hata kar wahan gay rakh do, background greenery kar do aur video 4K quality bana do...</string>
+    <string name="editor_ai_placeholder">Jaise: Thoda bright aur cinematic golden bana do, HD crisp quality aur halka slow-mo...</string>
+    <string name="editor_ai_button">AI Auto-Edit Apply Karo</string>
+    <string name="export_mp4_button">High-Quality MP4 Banao</string>
+    <string name="export_cancel_button">Export Roko</string>
+    <string name="export_done_title">Naya Video Taiyaar Hai!</string>
+    <string name="export_share_mp4">Video Share Karo</string>
     <string name="examples_label">Quick Examples:</string>
     <string name="generate_cta_video">Video Analyze &amp; Prompt Banao</string>
     <string name="generate_cta_text">Sirf Prompt Banao</string>
@@ -24,9 +32,9 @@
     <string name="retry_label">Dubara Try Karo</string>
     <string name="history_title">Saved Prompts</string>
     <string name="history_empty_title">Abhi koi saved prompt nahi hai</string>
-    <string name="history_empty_subtitle">Studio mein video ya Hinglish idea daal kar apna pehla AI editing prompt banao.</string>
+    <string name="history_empty_subtitle">AI Prompt tab mein video ya Hinglish idea daal kar apna pehla prompt banao.</string>
     <string name="guide_title">Kaise Use Karein</string>
-    <string name="guide_subtitle">Yahan bana hua prompt in real Video AI tools mein paste karke apna video edit karo.</string>
+    <string name="guide_subtitle">Aadmi→Gay swap ya AI background change ke liye ye prompts real Video AI tools mein paste karo.</string>
     <string name="cd_hero_banner">Cinema editing studio abstract wave banner</string>
     <string name="cd_transform_art">Before and after video transformation illustration</string>
     <string name="cd_play_pause">Play or pause video preview</string>
@@ -36,4 +44,6 @@
     <string name="cd_copy">Copy text to clipboard</string>
     <string name="cd_share">Share full editing plan</string>
     <string name="cd_clear_prompt">Clear prompt text</string>
+    <string name="cd_reset_edits">Reset all video edits</string>
+    <string name="cd_rotate_video">Rotate video 90 degrees</string>
 </resources>
