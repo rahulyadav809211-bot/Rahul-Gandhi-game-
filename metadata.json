@@ -1,0 +1,6 @@
+{
+  "name": "ClipPrompt",
+  "description": "Upload any video and type your desired edits in Hinglish to get AI scene analysis, ready-to-use video editing prompts, background/object swap plans, and 4K quality settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
