@@ -25,10 +25,10 @@ jobs:
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
 
-      - name: Accept Android SDK licenses and install platform
+      - name: Accept Android SDK licenses and install platform-tools
         run: |
-          yes | sdkmanager --licenses || true
-          sdkmanager "platform-tools" "platforms;android-36" "platforms;android-37" "build-tools;36.0.0" || true
+          yes | sdkmanager --licenses > /dev/null 2>&1 || true
+          sdkmanager --install "platform-tools" "build-tools;36.0.0" "platforms;android-36" || true
 
       - name: Restore or prepare debug keystore for CI signing
         run: |
@@ -47,24 +47,21 @@ jobs:
                 -dname "CN=Android Debug,O=Android,C=US"
             fi
           fi
+          ls -lh debug.keystore
 
-      - name: Set up Gradle
+      - name: Set up Gradle 9.3.1
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '9.3.1'
 
       - name: Build Debug APK
         run: |
-          if [ -f ./gradlew ]; then
-            chmod +x ./gradlew
-            ./gradlew :app:assembleDebug --stacktrace
-          else
-            gradle :app:assembleDebug --stacktrace
-          fi
+          gradle :app:assembleDebug --no-daemon --stacktrace
 
-      - name: Rename APK for easy download
+      - name: Prepare ClipPrompt.apk
         run: |
           cp app/build/outputs/apk/debug/app-debug.apk ClipPrompt.apk
+          ls -lh ClipPrompt.apk
 
       - name: Upload ClipPrompt APK artifact
         uses: actions/upload-artifact@v4
